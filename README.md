@@ -1,5 +1,7 @@
 # QR Code Generator
 
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
 Aplicação web local para geração de QR Codes a partir de qualquer texto, link ou conteúdo. Interface minimalista, sem servidor, sem instalação — basta abrir o arquivo `index.html` no navegador.
 
 ---
@@ -62,13 +64,13 @@ qr-generator/
 
 ## Tecnologias
 
-| Tecnologia | Versão | Papel |
-|---|---|---|
-| HTML5 | — | Estrutura semântica e acessível |
-| CSS3 | — | Estilo, variáveis, animações, responsividade |
-| JavaScript | ES6+ | Lógica de geração, validação e download |
-| [qrcodejs](https://github.com/davidshimjs/qrcodejs) | 1.0.0 | Geração do QR Code via `<canvas>` no browser |
-| [Inter](https://fonts.google.com/specimen/Inter) | — | Tipografia (Google Fonts) |
+| Tecnologia                                          | Versão | Papel                                        |
+| --------------------------------------------------- | ------ | -------------------------------------------- |
+| HTML5                                               | —      | Estrutura semântica e acessível              |
+| CSS3                                                | —      | Estilo, variáveis, animações, responsividade |
+| JavaScript                                          | ES6+   | Lógica de geração, validação e download      |
+| [qrcodejs](https://github.com/davidshimjs/qrcodejs) | 1.0.0  | Geração do QR Code via `<canvas>` no browser |
+| [Inter](https://fonts.google.com/specimen/Inter)    | —      | Tipografia (Google Fonts)                    |
 
 ### Por que qrcodejs?
 
